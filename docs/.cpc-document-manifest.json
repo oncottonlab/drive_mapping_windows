@@ -1,0 +1,27 @@
+{
+  "files": [
+    ".nojekyll",
+    "01_overview.png",
+    "01_overview.webp",
+    "02_create_and_share_folder.png",
+    "02_create_and_share_folder.webp",
+    "03_set_permissions.png",
+    "03_set_permissions.webp",
+    "04_map_the_drive.png",
+    "04_map_the_drive.webp",
+    "05_command_line_mapping.png",
+    "05_command_line_mapping.webp",
+    "06_consistent_setup.png",
+    "06_consistent_setup.webp",
+    "07_security_tips.png",
+    "07_security_tips.webp",
+    "08_troubleshooting.png",
+    "08_troubleshooting.webp",
+    "09_final_network_result.png",
+    "09_final_network_result.webp",
+    "favicon.ico",
+    "index.webp",
+    "logo.png",
+    "windows_shared_folder_same_drive_letter.html"
+  ]
+}
